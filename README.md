@@ -58,5 +58,5 @@ This project is licensed under the [MIT License](LICENSE).
 ## Acknowledgments
 
 - [ReactJS](https://reactjs.org/)
-- [Movie Database TMDb API](http://www.themoviedb.com/)
-- [Create React App](https://create-react-app.dev/)
+- [Movie Database TMDB API](https://www.themoviedb.org/)
+- [React ](https://react.dev/)
